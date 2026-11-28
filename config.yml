@@ -29,13 +29,8 @@ menu:
           weight: 6
 
 params:
-<<<<<<< HEAD
-    description: "This website hosts Sergii Arkhypov's research papers, data, curriculum vitae, and contact information."
-    author: Sergii Arkhypov 
-=======
     description: "This website hosts Sergii Arkhypov's research papers, course materials, data, curriculum vitae, and contact information."
     author: Sergii Arkhypov
->>>>>>> af3035e (test commit 9)
     # googleAnalyticsID: G-XXXXX
     DateFormat: January 2006
     defaultTheme: dark
