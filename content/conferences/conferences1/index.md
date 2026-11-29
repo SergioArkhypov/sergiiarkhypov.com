@@ -6,6 +6,9 @@ tags: ["VAR","Copula","philology"]
 author: ["Sergii Arkhypov", "Vladimir Chorniy", "Dorinel Bastide"]
 showToc: false
 disableAnchoredHeadings: false
+editPost:
+    URL: https://informaconnect.com/quantminds-international/
+    Text: "Informa - QuantMinds International (London)"
 
 ---
 
