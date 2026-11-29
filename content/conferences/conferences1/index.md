@@ -1,8 +1,8 @@
 ---
 title: "Dissection of high dimensional empirical copula into analytical components. Modelling implications"
-subtitle: Informa - QuantMinds International (London)
+summary: "Informa - QuantMinds International (London)"
 date: 2026-11-17
-tags: ["VAR","Copula","philology"]
+tags: ["VAR","Copula"]
 author: ["Sergii Arkhypov", "Vladimir Chorniy", "Dorinel Bastide"]
 showToc: false
 disableAnchoredHeadings: false
