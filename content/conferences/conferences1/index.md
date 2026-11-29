@@ -1,5 +1,6 @@
 ---
 title: "Dissection of high dimensional empirical copula into analytical components. Modelling implications"
+subtitle: Informa - QuantMinds International (London)
 date: 2026-11-17
 tags: ["VAR","Copula","philology"]
 author: ["Sergii Arkhypov", "Vladimir Chorniy", "Dorinel Bastide"]
@@ -7,7 +8,6 @@ showToc: false
 disableAnchoredHeadings: false
 
 ---
-Informa - QuantMinds International (London)
 
 * Known modelling challenges of historic VaR and Monte Carlo VaR
 * Reactivity challenge to joint projections. Persistence of joint tail behaviour in stress market regimes
