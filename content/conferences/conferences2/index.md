@@ -7,7 +7,7 @@ author: ["Sergii Arkhypov", "Vladimir Chorniy"]
 showToc: false
 disableAnchoredHeadings: false
 editPost:
-    URL: https://informaconnect.com/quantminds-international/
+    URL: https://informaconnect.com/riskminds-international/
     Text: "Informa - RiskMinds International (Amsterdam, Netherlands)"
 
 ---
