@@ -1,14 +1,14 @@
 ---
-title: "Equity-Credit portfolios modeling: market dynamics key drivers and modeling choices"
-summary: "Informa - QuantMinds International (Barcelona, Spain)"
-date: 2020-12-08
-tags: ["Equity","Credit"]
+title: "IM forecast quality: certain uncertainties and uncertain certainties"
+summary: "Informa - QuantMinds International (Hamburg, Germany)"
+date: 2020-11-06
+tags: ["IM","SIMM", "Back-testing"]
 author: ["Sergii Arkhypov", "Vladimir Chorniy"]
 showToc: false
 disableAnchoredHeadings: false
 editPost:
     URL: https://informaconnect.com/quantminds-international/
-    Text: "Informa - QuantMinds International (Barcelona, Spain)"
+    Text: "Informa - QuantMinds International (Hamburg, Germany)"
 
 ---
 
