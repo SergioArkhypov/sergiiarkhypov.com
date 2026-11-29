@@ -14,7 +14,3 @@ editPost:
 
 
 ---
-
-##### Download
-
-+ [Link](Chorniy_Arkhypov_VaRandTailDependance4.pdf)
