@@ -1,5 +1,5 @@
 ---
-title: "Assessing Forecasted Initial Margin in a Production Environment"
+title: "Assessing Forecasted Initial Margin in a Production Environment."
 summary: "Informa - RiskMinds International (Amsterdam, Netherlands)"
 date: 2019-12-05
 tags: ["IM","SIMM", "Back-testing"]

@@ -1,5 +1,5 @@
 ---
-title: "IM forecast quality: certain uncertainties and uncertain certainties"
+title: "IM forecast quality: certain uncertainties and uncertain certainties."
 summary: "Informa - QuantMinds International (Hamburg, Germany)"
 date: 2020-11-06
 tags: ["IM","SIMM", "Back-testing"]
