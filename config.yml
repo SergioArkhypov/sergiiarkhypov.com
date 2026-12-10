@@ -18,9 +18,6 @@ menu:
         - name: Papers
           url: papers/
           weight: 2
-        - name: Courses
-          url: courses/
-          weight: 3
         - name: Data
           url: data/
           weight: 4 
@@ -44,7 +41,7 @@ params:
     ShowBreadCrumbs: false
     ShowCodeCopyButtons: true
     ShowAllPagesInArchive: false
-    MainSections: [conferences, courses, papers, data]
+    MainSections: [conferences, papers, data]
     ShowToc: false
     disableScrollToTop: true
     TocOpen: true
@@ -66,8 +63,6 @@ params:
               url: data/
             - name: Conferences
               url: conferences/
-            - name: Courses
-              url: courses/
             - name: Tags
               url: tags/
             - name: Archive
