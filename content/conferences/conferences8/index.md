@@ -20,7 +20,3 @@ editPost:
 * Market regimes and implications for portfolio modelling.
 
 ---
-
-##### Download
-
-+ [Link](Chorniy_Arkhypov_VaRandTailDependance4.pdf)
