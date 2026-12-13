@@ -14,7 +14,7 @@ editPost:
 ##### Download
 
 + [Pre-print](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4529442)
-+ [Article](https://www.risk.net/node/7960990)
++ [Published](https://www.risk.net/node/7960990)
 
 ---
 

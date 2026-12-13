@@ -18,9 +18,6 @@ menu:
         - name: Papers
           url: papers/
           weight: 2
-        - name: Data
-          url: data/
-          weight: 4 
         - name: Blog
           url: https://en.wikipedia.org/wiki/Sergii_Arkhypov
           weight: 6
@@ -41,7 +38,7 @@ params:
     ShowBreadCrumbs: false
     ShowCodeCopyButtons: true
     ShowAllPagesInArchive: false
-    MainSections: [conferences, papers, data]
+    MainSections: [conferences, papers]
     ShowToc: false
     disableScrollToTop: true
     TocOpen: true
@@ -59,8 +56,6 @@ params:
           buttons:
             - name: Papers
               url: papers/
-            - name: Data
-              url: data/
             - name: Conferences
               url: conferences/
             - name: Tags
